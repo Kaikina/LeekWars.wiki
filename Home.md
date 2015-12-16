@@ -14,7 +14,7 @@ Notez que chaque fonction est clairement détaillée afin de vous en faciliter l
 
 ###Liste des fonctions de la librairie
 
-- [[spellWillKill(chip, enemy)|#test]]
+- [[spellWillKill(chip, enemy)|test]]
 - weaponWillKill(weapon, enemy)
 - getEnemiesInRange(range, from)
 - getAlliesInRange(range, from)
