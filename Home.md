@@ -14,11 +14,10 @@ Notez que chaque fonction est clairement détaillée afin de vous en faciliter l
 
 ###Liste des fonctions de la librairie
 
-- [[spellWillKill(chip, enemy)|test]]
+- spellWillKill(chip, enemy)
 - weaponWillKill(weapon, enemy)
 - getEnemiesInRange(range, from)
 - getAlliesInRange(range, from)
 - unitHasEffect(unit)
 - unitHasEffectOfType(unit, effectType)
 
-test to blabla
