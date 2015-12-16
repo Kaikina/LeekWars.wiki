@@ -21,4 +21,4 @@ Notez que chaque fonction est clairement détaillée afin de vous en faciliter l
 - unitHasEffect(unit)
 - unitHasEffectOfType(unit, effectType)
 
-<a name="test"></a>
+test to blabla
